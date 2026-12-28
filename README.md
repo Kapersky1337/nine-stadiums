@@ -1,6 +1,6 @@
 # Nine stadiums. One pitch.
 
-Zeel Patel · 28 December 2026 · Independent data check
+Zeel Patel, a researcher · 28 December 2026 · Independent data check
 
 [Open the map](index.html) · [Shareable chart](cover.png) · [Page evidence](coordinates.csv) · [Revision records](revisions.csv)
 
